@@ -1,4 +1,4 @@
-## 기능
+1. ## 기능
 
 ### 갤러리tab1
 * 인스타 글과 그림 show
@@ -18,9 +18,9 @@
 
 ## DB 스키마
 *  Visual Content table
-> **accounts**
-> *  id - varchar(255)
-> *  passwd - varchar(255)
+1. **accounts**
+*  id - varchar(255)
+*  passwd - varchar(255)
 1. id 
 2. contentType(img or video or voice)
 3. category(healing video, cheer up video, relax img)
