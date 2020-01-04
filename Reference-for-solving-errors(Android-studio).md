@@ -3,3 +3,6 @@ https://stackoverflow.com/questions/28460300/how-to-build-a-horizontal-listview-
 
 ### Horizontal ListView Click Event
 https://stackoverflow.com/questions/24471109/recyclerview-onclick
+
+### Grid View (GridView layout must have numColumns attribute)
+http://blog.naver.com/PostView.nhn?blogId=netrance&logNo=110140109549
