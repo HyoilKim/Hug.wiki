@@ -18,6 +18,9 @@
 
 ## DB 스키마
 *  Visual Content table
+> **accounts**
+> *  id - varchar(255)
+> *  passwd - varchar(255)
 1. id 
 2. contentType(img or video or voice)
 3. category(healing video, cheer up video, relax img)
