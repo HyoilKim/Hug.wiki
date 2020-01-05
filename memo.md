@@ -11,16 +11,16 @@
 ### tab3
 * 다이어리 모아보기(댓글, 좋아요)
 
-## tab4
+### tab4
 * 로그인하기(휴대전화 간편 로그인, api 문자인증)
 * 마이페이지(좋아요 목록(글,그림), 댓글 관리)
 
-## 보류
+### 보류
 * 1:1 대화
 * 푸쉬알람
 
 
-## DB 스키마
+### DB 스키마
 *  Visual Content table
 1. id 
 2. contentType(img or video or voice)
