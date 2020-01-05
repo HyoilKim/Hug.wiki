@@ -12,3 +12,6 @@ https://dpdpwl.tistory.com/3
 
 ### Expandable RecylerView
 https://dreamaz.tistory.com/223
+
+### auto next line layout
+https://github.com/google/flexbox-layout
