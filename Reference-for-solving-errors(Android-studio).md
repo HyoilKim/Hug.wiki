@@ -15,3 +15,6 @@ https://dreamaz.tistory.com/223
 
 ### auto next line layout
 https://github.com/google/flexbox-layout
+
+### chip setting
+https://material.io/develop/android/docs/getting-started/
