@@ -20,3 +20,5 @@ https://github.com/google/flexbox-layout
 https://material.io/develop/android/docs/getting-started/
 
 https://one-delay.tistory.com/95
+
+https://www.youtube.com/watch?v=BkFILpimHVk(dynamic chip style, 16:41)
