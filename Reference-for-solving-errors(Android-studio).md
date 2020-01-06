@@ -18,3 +18,5 @@ https://github.com/google/flexbox-layout
 
 ### chip setting
 https://material.io/develop/android/docs/getting-started/
+
+https://one-delay.tistory.com/95
