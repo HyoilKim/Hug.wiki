@@ -22,3 +22,6 @@ https://material.io/develop/android/docs/getting-started/
 https://one-delay.tistory.com/95
 
 https://www.youtube.com/watch?v=BkFILpimHVk(dynamic chip style, 16:41)
+
+### action bar design
+background - https://docko.tistory.com/entry/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-Action-Bar-%EC%83%89%EC%83%81-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0
